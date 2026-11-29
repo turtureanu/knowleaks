@@ -1,2 +1,3 @@
 node_modules
 public/glide.core.min.css
+*\.ts
