@@ -26,7 +26,7 @@
 		"@types/alpinejs": "^3.17.0",
 		"@types/js-cookie": "^3.0.6",
 		"alpinejs": "^3.17.5",
-		"astro": "7.4.13",
+		"astro": "7.4.14",
 		"astro-better-image-service": "^2.2.0",
 		"astro-purgecss": "^7.0.2",
 		"astro-robots-txt": "^1.0.0",
